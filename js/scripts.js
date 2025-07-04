@@ -67,17 +67,17 @@ window.addEventListener('DOMContentLoaded', event => {
             const html = `
             <div class="col">
                 <div class="card h-100 shadow-sm">
-                <a href="/startbootstrap-creative-gh-pages/page/ProductDetail/Detail.html?id=${p.id}">
+                <a href="/page/ProductDetail/Detail.html?id=${p.id}">
                     <img src="${p.img}" class="card-img-top" alt="${p.name}">
                 </a>
                 <div class="card-body">
                     <h5 class="card-title">
-                    <a href="/startbootstrap-creative-gh-pages/page/ProductDetail/Detail.html?id=${p.id}" class="text-decoration-none text-dark">
+                    <a href="/page/ProductDetail/Detail.html?id=${p.id}" class="text-decoration-none text-dark">
                         ${truncateText(p.name, 40)}
                     </a>
                     </h5>
                     <p class="card-text">${truncateText(p.desc, 60)}</p>
-                    <a href="/startbootstrap-creative-gh-pages/page/ProductDetail/Detail.html?id=${p.id}" class="btn btn-primary btn-sm">View Details</a>
+                    <a href="/page/ProductDetail/Detail.html?id=${p.id}" class="btn btn-primary btn-sm">View Details</a>
                     <button class="btn btn-outline-primary btn-sm float-end add-to-cart-btn" onclick="addToCart('${p.id}')">Add to Cart</button>
                 </div>
                 </div>
@@ -278,7 +278,7 @@ window.addEventListener('DOMContentLoaded', event => {
             html += `
             <tr>
                 <td colspan="4" class="text-end">
-                    <a href="/startbootstrap-creative-gh-pages/page/checkout.html" class="btn custom-checkout-btn">Go to Checkout</a>
+                    <a href="/page/checkout.html" class="btn custom-checkout-btn">Go to Checkout</a>
                 </td>
             </tr>
             `;
@@ -356,6 +356,6 @@ window.addEventListener('DOMContentLoaded', event => {
     // 2. Xóa sạch giỏ hàng (tuỳ bạn lưu giỏ hàng kiểu gì)
     // Ví dụ: nếu bạn lưu trong localStorage
     localStorage.removeItem('cart'); // hoặc tên key bạn dùng
-    window.location.href = '/startbootstrap-creative-gh-pages/page/thanks.html';
+    window.location.href = '/page/thanks.html';
     });
 });
